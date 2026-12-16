@@ -1,0 +1,6 @@
+{
+  "name": "Serverpod Participant Guide",
+  "description": "Interactive step-by-step setup, local development, code generation, and cloud deployment guide for Serverpod hackathon participants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
